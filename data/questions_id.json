@@ -1,0 +1,1966 @@
+{
+  "title": "SAP01 V4 (Jumat)",
+  "source": "SAP01 V4(jumat).exm",
+  "questions": [
+    {
+      "id": 1,
+      "number": 1,
+      "type": "single",
+      "section": "",
+      "question": "Anda ingin menetapkan nilai bawaan (preset) untuk sebuah field yang sering Anda isi. Untuk melakukannya, Anda memerlukan Parameter ID. Fungsi bantuan (help) manakah yang Anda gunakan untuk menemukan Parameter ID saat kursor berada di field tersebut?",
+      "options": [
+        {
+          "key": "A",
+          "text": "F1"
+        },
+        {
+          "key": "B",
+          "text": "F4"
+        },
+        {
+          "key": "C",
+          "text": "System help"
+        },
+        {
+          "key": "D",
+          "text": "F11"
+        },
+        {
+          "key": "E",
+          "text": "Application help"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "type": "single",
+      "section": "",
+      "question": "Ikon untuk memulai SAP GUI dikenal sebagai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Application Server"
+        },
+        {
+          "key": "B",
+          "text": "SAP Logon"
+        },
+        {
+          "key": "C",
+          "text": "System ID"
+        },
+        {
+          "key": "D",
+          "text": "Instance Number"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "type": "single",
+      "section": "",
+      "question": "Field berikut ditampilkan pada layar login awal SAP, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Client"
+        },
+        {
+          "key": "B",
+          "text": "Username"
+        },
+        {
+          "key": "C",
+          "text": "Language (Bahasa)"
+        },
+        {
+          "key": "D",
+          "text": "Server name (Nama server)"
+        },
+        {
+          "key": "E",
+          "text": "Password (Kata sandi)"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "type": "single",
+      "section": "",
+      "question": "SAP merupakan singkatan dari",
+      "options": [
+        {
+          "key": "A",
+          "text": "System, Application and Program"
+        },
+        {
+          "key": "B",
+          "text": "System, Application and Procedure"
+        },
+        {
+          "key": "C",
+          "text": "System Application Procurement"
+        },
+        {
+          "key": "D",
+          "text": "System, Application and Product"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "type": "single",
+      "section": "",
+      "question": "Layar SAP dapat berisi elemen layar sederhana berikut, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Command Field"
+        },
+        {
+          "key": "B",
+          "text": "Menu Bar"
+        },
+        {
+          "key": "C",
+          "text": "Standard Toolbar"
+        },
+        {
+          "key": "D",
+          "text": "Original Toolbar"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "type": "single",
+      "section": "",
+      "question": "Dimungkinkan untuk menambahkan dan menghapus transaksi serta folder dari User Menu",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "type": "single",
+      "section": "",
+      "question": "Untuk mengakhiri sesi logon dengan jendela pop-up konfirmasi, kita dapat menggunakan pintasan (shortcut) berikut",
+      "options": [
+        {
+          "key": "A",
+          "text": "/nend"
+        },
+        {
+          "key": "B",
+          "text": "/nex"
+        },
+        {
+          "key": "C",
+          "text": "/n"
+        },
+        {
+          "key": "D",
+          "text": "/i"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "type": "single",
+      "section": "",
+      "question": "Dimungkinkan untuk memasukkan alamat situs web ke dalam Favorites",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "type": "single",
+      "section": "",
+      "question": "Status Bar memungkinkan Anda menemukan transaksi tertentu ketika Anda tidak mengetahui transaction code (T-code)-nya",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "type": "single",
+      "section": "",
+      "question": "Tombol F4 digunakan untuk mengakses informasi bantuan (help) bagi field tertentu dalam sebuah transaksi",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "type": "single",
+      "section": "",
+      "question": "Anda dapat memasukkan transaction code ke dalam daftar Favorites untuk menjalankan transaksi tersebut",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "type": "single",
+      "section": "",
+      "question": "Salah satu field berikut pada Customer Master dikelola di tingkat Sales Area",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nama pelanggan (Customer name)"
+        },
+        {
+          "key": "B",
+          "text": "Alamat pelanggan (Customer address)"
+        },
+        {
+          "key": "C",
+          "text": "Shipping Condition"
+        },
+        {
+          "key": "D",
+          "text": "Nomor telepon pelanggan (Customer phone number)"
+        },
+        {
+          "key": "E",
+          "text": "Reconciliation Account"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "type": "single",
+      "section": "",
+      "question": "Dokumen (Document) berisi seluruh informasi relevan yang telah ditentukan sebelumnya dari Master Data dan elemen organisasi",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "type": "single",
+      "section": "",
+      "question": "Manakah dari pilihan berikut yang berisi seluruh informasi relevan yang telah ditentukan sebelumnya dari Master Data dan elemen organisasi?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Master Data"
+        },
+        {
+          "key": "B",
+          "text": "Transaksi (Transaction)"
+        },
+        {
+          "key": "C",
+          "text": "Laporan (Report)"
+        },
+        {
+          "key": "D",
+          "text": "Semua benar"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "type": "single",
+      "section": "",
+      "question": "Elemen organisasi utama (sentral) dalam Sales Order Management adalah",
+      "options": [
+        {
+          "key": "A",
+          "text": "Purchasing Organization"
+        },
+        {
+          "key": "B",
+          "text": "Sales Organization"
+        },
+        {
+          "key": "C",
+          "text": "Purchasing Group"
+        },
+        {
+          "key": "D",
+          "text": "Division"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "type": "single",
+      "section": "",
+      "question": "Client adalah elemen tingkat tertinggi dari seluruh elemen organisasi",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "type": "single",
+      "section": "",
+      "question": "Master Data adalah elemen dasar tertinggi dari konsep menyeluruh sistem (system-wide concept)",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "type": "single",
+      "section": "",
+      "question": "Dimungkinkan untuk memiliki lebih dari satu Sales Organization dalam satu Company Code",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "type": "single",
+      "section": "",
+      "question": "Data ini relevan bagi setiap Company Code dan Sales Organization di dalam sebuah perusahaan",
+      "options": [
+        {
+          "key": "A",
+          "text": "General Data"
+        },
+        {
+          "key": "B",
+          "text": "Data untuk Company Code"
+        },
+        {
+          "key": "C",
+          "text": "Data untuk Sales"
+        },
+        {
+          "key": "D",
+          "text": "Semua benar"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "type": "single",
+      "section": "",
+      "question": "Bagian berikut digunakan untuk mengubah nama pada Customer Master",
+      "options": [
+        {
+          "key": "A",
+          "text": "General Data"
+        },
+        {
+          "key": "B",
+          "text": "Data untuk Company Code"
+        },
+        {
+          "key": "C",
+          "text": "Data untuk Sales"
+        },
+        {
+          "key": "D",
+          "text": "Semua benar"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 21,
+      "number": 21,
+      "type": "single",
+      "section": "",
+      "question": "Jumlah pengiriman (delivery quantity) tidak perlu sama dengan jumlah pengambilan (picking quantity) pada Outbound Delivery agar Goods Issue dapat diposting",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 22,
+      "number": 22,
+      "type": "single",
+      "section": "",
+      "question": "Sistem secara otomatis memposting jumlah ke akun yang sesuai melalui Account Determination",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 23,
+      "number": 23,
+      "type": "single",
+      "section": "",
+      "question": "Proses yang melibatkan pengambilan material dari Storage Location dan menyiapkannya untuk pengiriman dikenal sebagai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Goods Issue"
+        },
+        {
+          "key": "B",
+          "text": "Goods Receipt"
+        },
+        {
+          "key": "C",
+          "text": "Picking"
+        },
+        {
+          "key": "D",
+          "text": "Packing"
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada yang benar"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 24,
+      "number": 24,
+      "type": "single",
+      "section": "",
+      "question": "Anda dapat membuat Outbound Delivery secara otomatis atau manual menggunakan daftar penagihan (Billing lists)",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 25,
+      "number": 25,
+      "type": "single",
+      "section": "",
+      "question": "Biaya dan pendapatan (Cost and Revenue) dapat diposting ke akun berikut",
+      "options": [
+        {
+          "key": "A",
+          "text": "Revenue (Pendapatan)"
+        },
+        {
+          "key": "B",
+          "text": "Sales Deductions (Potongan Penjualan)"
+        },
+        {
+          "key": "C",
+          "text": "Accrual Account (Akun Akrual)"
+        },
+        {
+          "key": "D",
+          "text": "Semua benar"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 26,
+      "number": 26,
+      "type": "single",
+      "section": "",
+      "question": "Saat menerima dan memverifikasi faktur (invoice) dari vendor dalam sistem SAP, akan terjadi posting ke Account Receivable",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 27,
+      "number": 27,
+      "type": "single",
+      "section": "",
+      "question": "Goods Issue harus dilakukan tepat setelah Sales Order",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 28,
+      "number": 28,
+      "type": "single",
+      "section": "",
+      "question": "Dokumen penagihan (Billing document) hanya dapat dibuat dengan mengacu pada dokumen Sales Order atau Delivery Order",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 29,
+      "number": 29,
+      "type": "single",
+      "section": "",
+      "question": "Proses yang melibatkan pengambilan material dari Storage Location dan menyiapkannya untuk pengiriman dikenal sebagai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Goods Issue"
+        },
+        {
+          "key": "B",
+          "text": "Goods Receipt"
+        },
+        {
+          "key": "C",
+          "text": "Picking"
+        },
+        {
+          "key": "D",
+          "text": "Packing"
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada yang benar"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 30,
+      "number": 30,
+      "type": "single",
+      "section": "",
+      "question": "Billing (penagihan) adalah langkah terakhir dalam proses penjualan (sales process)",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 31,
+      "number": 31,
+      "type": "single",
+      "section": "",
+      "question": "Selama proses Invoice Verification, pengguna dapat menggunakan dokumen berikut sebagai referensi",
+      "options": [
+        {
+          "key": "A",
+          "text": "Purchase Requisition"
+        },
+        {
+          "key": "B",
+          "text": "Purchase Order"
+        },
+        {
+          "key": "C",
+          "text": "Inquiry"
+        },
+        {
+          "key": "D",
+          "text": "Material Document"
+        },
+        {
+          "key": "E",
+          "text": "Accounting Document"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 32,
+      "number": 32,
+      "type": "single",
+      "section": "",
+      "question": "Anda dapat membuat kesepakatan dengan pelanggan mengenai pengiriman penuh atau parsial (complete and partial delivery) serta penggabungan pesanan (order combinations)",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 33,
+      "number": 33,
+      "type": "single",
+      "section": "",
+      "question": "Dokumen penagihan (Billing document) dapat dibuat dengan mengacu pada dokumen berikut",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inquiry dan Quotation"
+        },
+        {
+          "key": "B",
+          "text": "Sales Order dan Delivery"
+        },
+        {
+          "key": "C",
+          "text": "Quotation dan Sales Order"
+        },
+        {
+          "key": "D",
+          "text": "Delivery Document dan Billing Document"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 34,
+      "number": 34,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah komponen dari Financial Accounting (FI), kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "GL Accounting"
+        },
+        {
+          "key": "B",
+          "text": "Account Payable"
+        },
+        {
+          "key": "C",
+          "text": "Asset Accounting"
+        },
+        {
+          "key": "D",
+          "text": "Account Receivable"
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada yang benar"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 35,
+      "number": 35,
+      "type": "single",
+      "section": "",
+      "question": "Untuk menganalisis kinerja pada setiap divisi produk dan menghasilkan pelaporan segmen eksternal, Anda perlu membuat laporan berdasarkan struktur organisasi berikut",
+      "options": [
+        {
+          "key": "A",
+          "text": "Company Code"
+        },
+        {
+          "key": "B",
+          "text": "Functional Area"
+        },
+        {
+          "key": "C",
+          "text": "Business Area"
+        },
+        {
+          "key": "D",
+          "text": "Profit Center Accounting"
+        },
+        {
+          "key": "E",
+          "text": "Sales Area"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 36,
+      "number": 36,
+      "type": "single",
+      "section": "",
+      "question": "Pernyataan berikut benar mengenai Chart of Accounts, KECUALI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chart of Accounts menyediakan definisi G/L Account Master Record yang valid"
+        },
+        {
+          "key": "B",
+          "text": "Hanya satu Operating Chart of Accounts yang ditetapkan ke sebuah Company Code"
+        },
+        {
+          "key": "C",
+          "text": "Satu Chart of Accounts hanya dapat digunakan untuk satu Company Code"
+        },
+        {
+          "key": "D",
+          "text": "Local Chart of Accounts digunakan untuk memenuhi persyaratan hukum setempat"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 37,
+      "number": 37,
+      "type": "single",
+      "section": "",
+      "question": "Kegunaan dari Account Balance (Saldo Akun) adalah",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghasilkan saldo akun berdasarkan nomor akun, Company Code, tahun fiskal, Business Area, dan mata uang"
+        },
+        {
+          "key": "B",
+          "text": "Menampilkan ringkasan saldo angka transaksi untuk setiap periode berdasarkan debit dan kredit"
+        },
+        {
+          "key": "C",
+          "text": "Menampilkan saldo dalam representasi grafis"
+        },
+        {
+          "key": "D",
+          "text": "Melihat saldo dan menelusuri langsung ke tampilan line item"
+        },
+        {
+          "key": "E",
+          "text": "Semua benar"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 38,
+      "number": 38,
+      "type": "single",
+      "section": "",
+      "question": "Nilai kapitalisasi aset dapat disediakan secara otomatis oleh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Account Payable dan Bank Accounting"
+        },
+        {
+          "key": "B",
+          "text": "Account Receivable dan Bank Accounting"
+        },
+        {
+          "key": "C",
+          "text": "Purchasing / Inventory Management saja"
+        },
+        {
+          "key": "D",
+          "text": "Account Payable dan Account Receivable"
+        },
+        {
+          "key": "E",
+          "text": "Account Payable, Purchasing/Inventory Management, penyelesaian job order, atau penyelesaian proyek (project settlement)"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 39,
+      "number": 39,
+      "type": "single",
+      "section": "",
+      "question": "Pernyataan berikut adalah BENAR terkait Master Data terintegrasi, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Parameter Master Data dapat digunakan bersama (shared)"
+        },
+        {
+          "key": "B",
+          "text": "Mencakup Chart of Accounts bersama dan semua elemen account assignment dari buku besar pembantu (subsidiary ledgers) termasuk akuntansi biaya"
+        },
+        {
+          "key": "C",
+          "text": "Tidak dapat diverifikasi secara timbal balik untuk kebenaran dan validitasnya"
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada yang benar"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 40,
+      "number": 40,
+      "type": "single",
+      "section": "",
+      "question": "Pernyataan berikut adalah SALAH terkait sebuah dokumen (document)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dimungkinkan untuk memposting transaksi tanpa memasukkan tanggal dokumen (document date)"
+        },
+        {
+          "key": "B",
+          "text": "Selisih saldo debit dan kredit bernilai nol"
+        },
+        {
+          "key": "C",
+          "text": "Field wajib (required field) harus diisi karena perusahaan perlu menyimpan informasi penting mengenai transaksi"
+        },
+        {
+          "key": "D",
+          "text": "Anda harus memasukkan nomor akun (G/L, Vendor, atau Customer) dan jumlahnya"
+        },
+        {
+          "key": "E",
+          "text": "Terhubung ke dokumen asli yang memicu posting dalam akuntansi"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 41,
+      "number": 41,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah sudut pandang internal untuk Management Accounting, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Controller"
+        },
+        {
+          "key": "B",
+          "text": "Manajer (Manager)"
+        },
+        {
+          "key": "C",
+          "text": "Pemangku kepentingan eksternal (Stakeholders)"
+        },
+        {
+          "key": "D",
+          "text": "Kepala Departemen (Head of Department)"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 42,
+      "number": 42,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah kapabilitas dari Controlling (CO), kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Internal Orders"
+        },
+        {
+          "key": "B",
+          "text": "Activity Based Costing"
+        },
+        {
+          "key": "C",
+          "text": "Profitability Analysis"
+        },
+        {
+          "key": "D",
+          "text": "Profit Center"
+        },
+        {
+          "key": "E",
+          "text": "Product Cost Controlling"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 43,
+      "number": 43,
+      "type": "single",
+      "section": "",
+      "question": "Profit Center menganalisis laba atau rugi suatu organisasi berdasarkan masing-masing segmen pasar",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 44,
+      "number": 44,
+      "type": "single",
+      "section": "",
+      "question": "Overhead Cost Controlling tidak dapat menetapkan biaya ke Cost Center tempat aktivitas yang menimbulkan overhead tersebut terjadi",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 45,
+      "number": 45,
+      "type": "single",
+      "section": "",
+      "question": "Product Cost Controlling dapat membantu kita memantau biaya produk pada setiap tahap proses manufaktur",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 46,
+      "number": 46,
+      "type": "single",
+      "section": "",
+      "question": "Profitability Analysis dapat digunakan untuk menganalisis segmen pasar perusahaan",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 47,
+      "number": 47,
+      "type": "single",
+      "section": "",
+      "question": "Dalam sistem SAP yang terintegrasi, kita dapat mentransfer data ke Cost Center Accounting dari komponen aplikasi berikut, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Financial Accounting"
+        },
+        {
+          "key": "B",
+          "text": "Production Planning"
+        },
+        {
+          "key": "C",
+          "text": "Sales and Distribution"
+        },
+        {
+          "key": "D",
+          "text": "Material Management"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 48,
+      "number": 48,
+      "type": "single",
+      "section": "",
+      "question": "Unit organisasi terkecil dalam struktur organisasi adalah",
+      "options": [
+        {
+          "key": "A",
+          "text": "Position"
+        },
+        {
+          "key": "B",
+          "text": "Job"
+        },
+        {
+          "key": "C",
+          "text": "Division"
+        },
+        {
+          "key": "D",
+          "text": "Organizational Units"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 49,
+      "number": 49,
+      "type": "single",
+      "section": "",
+      "question": "Pernyataan berikut adalah BENAR terkait Recruitment, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Saat merekrut pelamar, Anda dapat mentransfer data pelamar yang tercatat di Recruitment ke Personnel Administration sebagai data karyawan"
+        },
+        {
+          "key": "B",
+          "text": "Harus ada integrasi langsung antara Recruitment dengan Training and Event Management"
+        },
+        {
+          "key": "C",
+          "text": "Posisi kosong (vacant positions) merupakan pemicu proses rekrutmen"
+        },
+        {
+          "key": "D",
+          "text": "Profile matchup adalah proses mencocokkan persyaratan lowongan dengan keterampilan pelamar"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 50,
+      "number": 50,
+      "type": "single",
+      "section": "",
+      "question": "Objek berikut hanya dapat ditetapkan ke objek Organizational Unit",
+      "options": [
+        {
+          "key": "A",
+          "text": "Position"
+        },
+        {
+          "key": "B",
+          "text": "Job"
+        },
+        {
+          "key": "C",
+          "text": "Personal Development"
+        },
+        {
+          "key": "D",
+          "text": "Person"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 51,
+      "number": 51,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah pernyataan yang BENAR terkait pemeliharaan Infotype (infotype maintenance)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika Anda ingin mengelola satu Infotype secara individual, Anda dapat menggunakan Personnel Actions"
+        },
+        {
+          "key": "B",
+          "text": "Anda dapat mengelola urutan beberapa Infotype untuk satu karyawan melalui Single Screen Maintenance"
+        },
+        {
+          "key": "C",
+          "text": "Fast Entry memungkinkan pemeliharaan satu Infotype sekaligus untuk beberapa karyawan"
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada yang benar"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 52,
+      "number": 52,
+      "type": "single",
+      "section": "",
+      "question": "Infotype Organizational Assignment merupakan Infotype penting bagi setiap data karyawan karena di dalamnya dikelola tiga struktur penting",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 53,
+      "number": 53,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah cara-cara untuk mengelola data karyawan, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Single Screen Maintenance"
+        },
+        {
+          "key": "B",
+          "text": "Personnel Action"
+        },
+        {
+          "key": "C",
+          "text": "Fast Entry"
+        },
+        {
+          "key": "D",
+          "text": "Fast Action Screen"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 54,
+      "number": 54,
+      "type": "single",
+      "section": "",
+      "question": "Organizational Plan dapat terdiri dari seluruh objek SAP berikut, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Organizational Unit"
+        },
+        {
+          "key": "B",
+          "text": "Position"
+        },
+        {
+          "key": "C",
+          "text": "Job"
+        },
+        {
+          "key": "D",
+          "text": "Person"
+        },
+        {
+          "key": "E",
+          "text": "Controlling Area"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 55,
+      "number": 55,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah pernyataan yang BENAR mengenai submodul Payroll, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Salah satu aktivitas lanjutannya adalah mentransfer hasil penggajian ke mySAP ERP Financials. Ini berarti terdapat integrasi yang erat antara submodul Payroll dan modul Financials"
+        },
+        {
+          "key": "B",
+          "text": "Payroll dihitung melalui dua langkah utama, yaitu pengelompokan elemen remunerasi serta potongan wajib dan sukarela"
+        },
+        {
+          "key": "C",
+          "text": "Perhitungan Payroll tidak berkaitan sama sekali dengan data waktu karyawan (employee time data)"
+        },
+        {
+          "key": "D",
+          "text": "Setiap karyawan dapat melihat informasi slip remunerasi (remuneration statement) masing-masing menggunakan aplikasi Employee Self-Service"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 56,
+      "number": 56,
+      "type": "single",
+      "section": "",
+      "question": "Menu pada Training and Event Management yang memungkinkan Anda mengakses fungsi individual aplikasi secara langsung melalui objek pada business event catalog dikenal sebagai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Attendances menu"
+        },
+        {
+          "key": "B",
+          "text": "Day to days menu"
+        },
+        {
+          "key": "C",
+          "text": "Dynamic menu"
+        },
+        {
+          "key": "D",
+          "text": "Business event menu"
+        },
+        {
+          "key": "E",
+          "text": "Semua benar"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 57,
+      "number": 57,
+      "type": "single",
+      "section": "",
+      "question": "Bapak George Vega memegang posisi sebagai Finance Manager, sedangkan Ibu Catherine Camino sebagai IT Manager. Keduanya memiliki tugas yang sama yaitu Team Lead dan menyusun target departemen. Tugas-tugas tersebut diwariskan dari objek berikut",
+      "options": [
+        {
+          "key": "A",
+          "text": "Position"
+        },
+        {
+          "key": "B",
+          "text": "Job"
+        },
+        {
+          "key": "C",
+          "text": "Division"
+        },
+        {
+          "key": "D",
+          "text": "Organizational Units"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 58,
+      "number": 58,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah struktur penting untuk pemeliharaan data karyawan, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Personnel Structure"
+        },
+        {
+          "key": "B",
+          "text": "Enterprise Structure"
+        },
+        {
+          "key": "C",
+          "text": "Employee Maintenance Structure"
+        },
+        {
+          "key": "D",
+          "text": "Organizational Structure"
+        }
+      ],
+      "answers": [
+        "C"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 59,
+      "number": 59,
+      "type": "single",
+      "section": "",
+      "question": "Berikut mencakup berbagai proses dalam fungsi Payroll, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembuatan hasil Payroll (Creation of Payroll result)"
+        },
+        {
+          "key": "B",
+          "text": "Remuneration statement (Slip gaji)"
+        },
+        {
+          "key": "C",
+          "text": "Transfer Bank (Bank Transfer)"
+        },
+        {
+          "key": "D",
+          "text": "Pembayaran dengan Cek (Payment by Check)"
+        },
+        {
+          "key": "E",
+          "text": "Booking Business Event"
+        }
+      ],
+      "answers": [
+        "E"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 60,
+      "number": 60,
+      "type": "single",
+      "section": "",
+      "question": "Kombinasi dari penggajian bruto (gross payroll) dan penggajian neto khusus negara (country-specific net payroll) adalah",
+      "options": [
+        {
+          "key": "A",
+          "text": "Employee remuneration statement"
+        },
+        {
+          "key": "B",
+          "text": "HCM Master Data"
+        },
+        {
+          "key": "C",
+          "text": "Time Data"
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada yang benar"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 61,
+      "number": 61,
+      "type": "single",
+      "section": "",
+      "question": "Bapak John Kernel bekerja di Departemen HR. Ia akan mentransfer data pelamar baru menjadi data karyawan. Proses ini menggunakan submodul berikut dalam SAP HCM",
+      "options": [
+        {
+          "key": "A",
+          "text": "Personnel Development"
+        },
+        {
+          "key": "B",
+          "text": "Personnel Management"
+        },
+        {
+          "key": "C",
+          "text": "Appraisal"
+        },
+        {
+          "key": "D",
+          "text": "Personnel Cost Planning"
+        },
+        {
+          "key": "E",
+          "text": "Payroll"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 62,
+      "number": 62,
+      "type": "single",
+      "section": "",
+      "question": "Arsitektur sistem tiga lapis (three-tier system) terdiri dari lapisan berikut, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Database Layer"
+        },
+        {
+          "key": "B",
+          "text": "Communication Layer"
+        },
+        {
+          "key": "C",
+          "text": "Application Layer"
+        },
+        {
+          "key": "D",
+          "text": "Presentation Layer"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 63,
+      "number": 63,
+      "type": "single",
+      "section": "",
+      "question": "Setelah proses selesai, hasil dari work process dikirim kembali melalui dispatcher ke SAP GUI",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 64,
+      "number": 64,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah komponen data dalam sistem SAP, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Client"
+        },
+        {
+          "key": "B",
+          "text": "Customizing setting"
+        },
+        {
+          "key": "C",
+          "text": "Repository"
+        },
+        {
+          "key": "D",
+          "text": "ABAP Workbench"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 65,
+      "number": 65,
+      "type": "single",
+      "section": "",
+      "question": "Seluruh data dan program dalam sistem SAP disimpan di dalam Client",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 66,
+      "number": 66,
+      "type": "single",
+      "section": "",
+      "question": "Ketika pengguna membuat Purchase Order di Client 200, dokumen tersebut juga dapat ditemukan di Client 300",
+      "options": [
+        {
+          "key": "A",
+          "text": "BENAR"
+        },
+        {
+          "key": "B",
+          "text": "SALAH"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 67,
+      "number": 67,
+      "type": "single",
+      "section": "",
+      "question": "Kerangka kerja bisnis (business framework) berikut yang memungkinkan sistem eksternal memanggil fungsi dan program aplikasi dari komponen bisnis SAP dikenal sebagai",
+      "options": [
+        {
+          "key": "A",
+          "text": "BAPI"
+        },
+        {
+          "key": "B",
+          "text": "ALE"
+        },
+        {
+          "key": "C",
+          "text": "Business Type"
+        },
+        {
+          "key": "D",
+          "text": "Method"
+        }
+      ],
+      "answers": [
+        "A"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 68,
+      "number": 68,
+      "type": "single",
+      "section": "",
+      "question": "Proses berikut untuk menjalankan program aplikasi dikenal sebagai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Presentation Process"
+        },
+        {
+          "key": "B",
+          "text": "Application Process"
+        },
+        {
+          "key": "C",
+          "text": "Database Process"
+        },
+        {
+          "key": "D",
+          "text": "Software view"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 69,
+      "number": 69,
+      "type": "single",
+      "section": "",
+      "question": "Client yang digunakan untuk pelatihan (training) sebaiknya dibuat pada sistem SAP berikut",
+      "options": [
+        {
+          "key": "A",
+          "text": "Development"
+        },
+        {
+          "key": "B",
+          "text": "Quality Assurance"
+        },
+        {
+          "key": "C",
+          "text": "Production"
+        }
+      ],
+      "answers": [
+        "B"
+      ],
+      "explanation": "",
+      "images": []
+    },
+    {
+      "id": 70,
+      "number": 70,
+      "type": "single",
+      "section": "",
+      "question": "Berikut adalah karakteristik utama dari konsep ACID, kecuali",
+      "options": [
+        {
+          "key": "A",
+          "text": "Atomic"
+        },
+        {
+          "key": "B",
+          "text": "Consistent"
+        },
+        {
+          "key": "C",
+          "text": "Isolated"
+        },
+        {
+          "key": "D",
+          "text": "Dynamic"
+        }
+      ],
+      "answers": [
+        "D"
+      ],
+      "explanation": "",
+      "images": []
+    }
+  ]
+}

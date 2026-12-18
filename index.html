@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAP01 Exam Practice &amp; Q&amp;A</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">SAP01</div>
+        <div class="brand-text">
+          <h1 id="app-title" class="brand-title">SAP01 Practice</h1>
+          <span id="app-subtitle" class="brand-subtitle">Latihan Soal &amp; Bank Jawaban</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button type="button" id="tab-practice" class="nav-tab active" data-tab="practice">
+          Latihan
+        </button>
+        <button type="button" id="tab-qa" class="nav-tab" data-tab="qa">
+          Bank Soal &amp; Jawaban
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <div id="lang-switcher" class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" id="lang-btn-en" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" id="lang-btn-id" class="lang-btn active" data-lang="id">ID</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Data missing / error banner -->
+    <section id="data-error-view" class="card empty-state hidden" role="alert">
+      <h2 id="error-title">Data soal belum tersedia</h2>
+      <p id="error-desc">File <code>data/questions-bundle.js</code> belum dimuat atau tidak berisi soal.</p>
+    </section>
+
+    <!-- PRACTICE TAB -->
+    <section id="view-practice" class="tab-view">
+      <!-- 1. Pre-Quiz Setup Screen -->
+      <div id="practice-setup" class="setup-container">
+        <div class="card setup-card">
+          <div class="setup-header">
+            <h2 id="setup-heading">Pengaturan Latihan</h2>
+            <p id="setup-subheading" class="muted">Pilih urutan soal dan mode latihan sebelum memulai.</p>
+          </div>
+
+          <div id="dataset-stats" class="stats-strip"></div>
+
+          <div class="setup-section">
+            <label class="section-label" id="label-order-mode">Urutan Soal</label>
+            <div class="choice-grid">
+              <label class="choice-card selected" data-radio-group="orderMode">
+                <input type="radio" name="orderMode" value="original" checked />
+                <div class="choice-content">
+                  <span class="choice-title" id="order-original-title">Sesuai Urutan Asli</span>
+                  <span class="choice-desc" id="order-original-desc">Soal ditampilkan berurutan dari nomor awal hingga akhir.</span>
+                </div>
+              </label>
+              <label class="choice-card" data-radio-group="orderMode">
+                <input type="radio" name="orderMode" value="shuffle" />
+                <div class="choice-content">
+                  <span class="choice-title" id="order-shuffle-title">Acak (Shuffle)</span>
+                  <span class="choice-desc" id="order-shuffle-desc">Urutan soal diacak secara random untuk simulasi ujian.</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="setup-section">
+            <label class="section-label" id="label-feedback-mode">Mode Koreksi</label>
+            <div class="choice-grid">
+              <label class="choice-card selected" data-radio-group="feedbackMode">
+                <input type="radio" name="feedbackMode" value="instant" checked />
+                <div class="choice-content">
+                  <span class="choice-title" id="feedback-instant-title">Koreksi Langsung</span>
+                  <span class="choice-desc" id="feedback-instant-desc">Bisa cek jawaban benar/salah &amp; pembahasan di setiap soal.</span>
+                </div>
+              </label>
+              <label class="choice-card" data-radio-group="feedbackMode">
+                <input type="radio" name="feedbackMode" value="end" />
+                <div class="choice-content">
+                  <span class="choice-title" id="feedback-end-title">Koreksi di Akhir</span>
+                  <span class="choice-desc" id="feedback-end-desc">Mode simulasi ujian; hasil dan pembahasan tampil setelah selesai.</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="setup-row">
+            <div class="setup-field">
+              <label class="section-label" for="setup-scope" id="label-scope">Jumlah Soal</label>
+              <select id="setup-scope" class="form-control">
+                <option value="all" id="opt-scope-all">Semua Soal</option>
+                <option value="20" id="opt-scope-20">20 Soal</option>
+                <option value="40" id="opt-scope-40">40 Soal</option>
+                <option value="60" id="opt-scope-60">60 Soal</option>
+                <option value="custom" id="opt-scope-custom">Jumlah Kustom</option>
+                <option value="range" id="opt-scope-range">Rentang Nomor</option>
+              </select>
+            </div>
+
+            <div class="setup-field hidden" id="field-custom-count">
+              <label class="section-label" for="setup-custom-count" id="label-custom-count">Masukkan Jumlah</label>
+              <input type="number" id="setup-custom-count" class="form-control" min="1" value="20" />
+            </div>
+
+            <div class="setup-field hidden" id="field-range">
+              <label class="section-label" id="label-range">Rentang Nomor Soal</label>
+              <div class="range-inputs">
+                <input type="number" id="setup-range-start" class="form-control" min="1" value="1" />
+                <span class="range-sep">&ndash;</span>
+                <input type="number" id="setup-range-end" class="form-control" min="1" value="20" />
+              </div>
+            </div>
+
+            <div class="setup-field hidden" id="field-section">
+              <label class="section-label" for="setup-section-filter" id="label-section-filter">Topik / Bagian</label>
+              <select id="setup-section-filter" class="form-control"></select>
+            </div>
+          </div>
+
+          <div class="setup-footer">
+            <button type="button" id="btn-start-quiz" class="btn btn-primary btn-lg">
+              Mulai Latihan
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Active Quiz Screen -->
+      <div id="practice-quiz" class="quiz-container hidden">
+        <div class="quiz-topbar card">
+          <div class="quiz-progress-info">
+            <div class="quiz-counter-row">
+              <span id="quiz-progress-text" class="quiz-counter">Soal 1 / 10</span>
+              <span id="quiz-orig-num" class="badge badge-neutral">#1</span>
+              <span id="quiz-order-badge" class="badge badge-info">Urutan Asli</span>
+            </div>
+            <div class="progress-track">
+              <div id="quiz-progress-bar" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+          <div class="quiz-topbar-actions">
+            <span id="quiz-answered-summary" class="topbar-stat">0 dijawab</span>
+            <button type="button" id="btn-back-setup" class="btn btn-ghost btn-sm">Pengaturan</button>
+            <button type="button" id="btn-finish-top" class="btn btn-primary btn-sm">Selesai</button>
+          </div>
+        </div>
+
+        <div class="quiz-layout">
+          <div class="quiz-main">
+            <article class="card question-card">
+              <div class="question-meta">
+                <div class="question-badges">
+                  <span id="q-section-badge" class="badge badge-neutral hidden"></span>
+                  <span id="q-type-badge" class="badge badge-accent">Pilihan Tunggal</span>
+                </div>
+                <button type="button" id="btn-flag-question" class="btn btn-flag" aria-pressed="false">
+                  <span class="flag-icon" aria-hidden="true">&#9873;</span>
+                  <span id="btn-flag-label">Tandai</span>
+                </button>
+              </div>
+
+              <div id="q-text" class="question-text"></div>
+              <div id="q-images" class="question-images hidden"></div>
+
+              <div id="q-options" class="options-list" role="group"></div>
+
+              <div id="q-feedback" class="feedback-box hidden">
+                <div id="q-feedback-header" class="feedback-header"></div>
+                <div id="q-feedback-answer" class="feedback-answer"></div>
+                <div id="q-feedback-explanation" class="feedback-explanation"></div>
+              </div>
+
+              <div class="question-actions">
+                <button type="button" id="btn-prev" class="btn btn-secondary">Sebelumnya</button>
+                <div class="question-actions-right">
+                  <button type="button" id="btn-check" class="btn btn-outline-primary">Periksa Jawaban</button>
+                  <button type="button" id="btn-next" class="btn btn-primary">Selanjutnya</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="quiz-sidebar">
+            <div class="card navigator-card">
+              <div class="navigator-header">
+                <h3 id="nav-heading">Navigasi Soal</h3>
+                <div class="nav-filters" role="group">
+                  <button type="button" class="pill-btn active" data-nav-filter="all" id="nav-filter-all">Semua</button>
+                  <button type="button" class="pill-btn" data-nav-filter="unanswered" id="nav-filter-unanswered">Belum</button>
+                  <button type="button" class="pill-btn" data-nav-filter="flagged" id="nav-filter-flagged">Ditandai</button>
+                </div>
+              </div>
+
+              <div id="navigator-grid" class="navigator-grid"></div>
+
+              <div class="navigator-legend">
+                <span class="legend-item"><i class="dot dot-current"></i><span id="legend-current">Aktif</span></span>
+                <span class="legend-item"><i class="dot dot-answered"></i><span id="legend-answered">Dijawab</span></span>
+                <span class="legend-item"><i class="dot dot-correct"></i><span id="legend-correct">Benar</span></span>
+                <span class="legend-item"><i class="dot dot-wrong"></i><span id="legend-wrong">Salah</span></span>
+                <span class="legend-item"><i class="dot dot-flagged"></i><span id="legend-flagged">Ditandai</span></span>
+              </div>
+
+              <button type="button" id="btn-finish-sidebar" class="btn btn-primary btn-block">
+                Selesai &amp; Lihat Skor
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- 3. Finish & Review Screen -->
+      <div id="practice-review" class="review-container hidden">
+        <div class="card score-card">
+          <div class="score-hero">
+            <div class="score-circle">
+              <span id="score-percent" class="score-percent">0%</span>
+              <span id="score-label" class="score-label">Skor</span>
+            </div>
+            <div class="score-details">
+              <h2 id="review-heading">Hasil Latihan</h2>
+              <p id="review-subheading" class="muted"></p>
+              <div class="score-metrics">
+                <div class="metric metric-correct">
+                  <span id="metric-correct-val" class="metric-val">0</span>
+                  <span id="metric-correct-lbl" class="metric-lbl">Benar</span>
+                </div>
+                <div class="metric metric-wrong">
+                  <span id="metric-wrong-val" class="metric-val">0</span>
+                  <span id="metric-wrong-lbl" class="metric-lbl">Salah</span>
+                </div>
+                <div class="metric metric-unanswered">
+                  <span id="metric-unanswered-val" class="metric-val">0</span>
+                  <span id="metric-unanswered-lbl" class="metric-lbl">Kosong</span>
+                </div>
+              </div>
+              <div class="score-actions">
+                <button type="button" id="btn-retry-wrong" class="btn btn-outline-primary hidden">
+                  Ulangi Soal Salah
+                </button>
+                <button type="button" id="btn-new-session" class="btn btn-primary">
+                  Mulai Sesi Baru
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-toolbar">
+          <h3 id="review-list-heading">Pembahasan Jawaban</h3>
+          <div class="pill-group" role="group">
+            <button type="button" class="pill-btn active" data-review-filter="all" id="rev-filter-all">Semua</button>
+            <button type="button" class="pill-btn" data-review-filter="wrong" id="rev-filter-wrong">Salah</button>
+            <button type="button" class="pill-btn" data-review-filter="correct" id="rev-filter-correct">Benar</button>
+            <button type="button" class="pill-btn" data-review-filter="flagged" id="rev-filter-flagged">Ditandai</button>
+          </div>
+        </div>
+
+        <div id="review-list" class="qa-list"></div>
+      </div>
+    </section>
+
+    <!-- Q&A STUDY TAB -->
+    <section id="view-qa" class="tab-view hidden">
+      <div class="card qa-toolbar">
+        <div class="qa-toolbar-top">
+          <div>
+            <h2 id="qa-heading">Bank Soal &amp; Jawaban</h2>
+            <p id="qa-count-label" class="muted"></p>
+          </div>
+          <button type="button" id="btn-toggle-qa-answers" class="btn btn-outline-primary">
+            Sembunyikan Jawaban
+          </button>
+        </div>
+
+        <div class="qa-filters">
+          <div class="search-wrap">
+            <input type="search" id="qa-search" class="form-control" placeholder="Cari soal, opsi, nomor..." autocomplete="off" />
+          </div>
+          <select id="qa-type-filter" class="form-control qa-select">
+            <option value="all" id="qa-type-all">Semua Tipe</option>
+            <option value="single" id="qa-type-single">Pilihan Tunggal</option>
+            <option value="multiple" id="qa-type-multiple">Pilihan Ganda</option>
+          </select>
+          <select id="qa-section-filter" class="form-control qa-select hidden"></select>
+        </div>
+      </div>
+
+      <div id="qa-list" class="qa-list"></div>
+      <div id="qa-empty" class="card empty-state hidden">
+        <p id="qa-empty-text">Tidak ada soal yang cocok dengan pencarian Anda.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="image-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <img id="modal-img" src="" alt="Question figure" />
+    </div>
+  </div>
+
+  <script src="data/questions-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
